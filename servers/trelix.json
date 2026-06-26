@@ -1,0 +1,21 @@
+{
+    "name": "trelix",
+    "display_name": "trelix",
+    "description": "Semantic code search — Tree-sitter AST parsing, hybrid BM25+vector search, call-graph expansion.Zero infra (SQLite). 20+ languages.",
+    "homepage": "https://github.com/sairam0424/trelix",
+    "license": "MIT",
+    "categories": ["code", "search", "development"],
+    "install": {
+      "pip": "trelix-mcp"
+    },
+    "runtime": {
+      "type": "stdio",
+      "command": "trelix-mcp"
+    },
+    "tools": [
+      {"name": "search_code", "description": "Hybrid semantic + BM25 code search"},
+      {"name": "index_codebase", "description": "Index a repository for search"},
+      {"name": "get_symbol", "description": "Get full source of a symbol by qualified name"},
+      {"name": "blast_radius", "description": "Find everything that depends on a symbol"}
+    ] 
+}
